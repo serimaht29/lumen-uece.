@@ -1,0 +1,18 @@
+LUMEN — pacote instalável (PWA)
+
+CONTEÚDO
+- index.html: aplicação LUMEN original, com os recursos e dados locais preservados.
+- manifest.webmanifest: nome, ícones e comportamento de instalação.
+- sw.js: cache do aplicativo para abrir a estrutura principal offline.
+- lumen-icon-192.png e lumen-icon-512.png: ícones do LUMEN extraídos da marca já presente no HTML.
+
+COMO INSTALAR NO ANDROID
+1. Publique TODOS os arquivos desta pasta juntos em um endereço HTTPS (por exemplo, GitHub Pages).
+2. Abra o endereço do LUMEN no Google Chrome.
+3. Toque em ⋮ > Instalar aplicativo (ou Adicionar à tela inicial).
+4. Confirme. O ícone LUMEN aparecerá na tela inicial e na gaveta de aplicativos.
+
+IMPORTANTE
+- O navegador só permite instalação PWA a partir de HTTPS (ou localhost). Não é possível instalar diretamente abrindo o index.html como arquivo local.
+- O cache offline cobre o shell do LUMEN e os recursos locais. Videoaulas, pesquisas externas, integrações, IA e conteúdos online continuam exigindo internet.
+- Os registros do LUMEN continuam no armazenamento local do navegador/dispositivo; este pacote não cria sincronização entre aparelhos.
