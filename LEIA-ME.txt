@@ -1,18 +1,18 @@
-LUMEN — pacote instalável (PWA)
+LUMEN — pacote atualizado
 
-CONTEÚDO
-- index.html: aplicação LUMEN original, com os recursos e dados locais preservados.
-- manifest.webmanifest: nome, ícones e comportamento de instalação.
-- sw.js: cache do aplicativo para abrir a estrutura principal offline.
-- lumen-icon-192.png e lumen-icon-512.png: ícones do LUMEN extraídos da marca já presente no HTML.
+Arquivos:
+- index.html: aplicação LUMEN atualizada
+- manifest.webmanifest: identificação da aplicação instalável
+- sw.js: cache offline básico (Service Worker)
 
-COMO INSTALAR NO ANDROID
-1. Publique TODOS os arquivos desta pasta juntos em um endereço HTTPS (por exemplo, GitHub Pages).
-2. Abra o endereço do LUMEN no Google Chrome.
-3. Toque em ⋮ > Instalar aplicativo (ou Adicionar à tela inicial).
-4. Confirme. O ícone LUMEN aparecerá na tela inicial e na gaveta de aplicativos.
+Instalação:
+1. Publique os três arquivos juntos em um endereço HTTPS.
+2. Abra o endereço no Chrome do Android.
+3. No menu ⋮, escolha “Instalar app” ou “Adicionar à tela inicial”.
+4. O botão “Instalar LUMEN” dentro da aba Conta também pode aparecer quando o navegador disponibilizar o convite de instalação.
 
-IMPORTANTE
-- O navegador só permite instalação PWA a partir de HTTPS (ou localhost). Não é possível instalar diretamente abrindo o index.html como arquivo local.
-- O cache offline cobre o shell do LUMEN e os recursos locais. Videoaulas, pesquisas externas, integrações, IA e conteúdos online continuam exigindo internet.
-- Os registros do LUMEN continuam no armazenamento local do navegador/dispositivo; este pacote não cria sincronização entre aparelhos.
+Importante:
+- O Service Worker e a instalação PWA não funcionam abrindo o HTML diretamente como arquivo local; exigem HTTPS (ou localhost).
+- Os dados do aplicativo continuam guardados localmente no navegador. O campo de e-mail é apenas uma identificação local, não login real.
+- Login seguro por e-mail e sincronização em nuvem ainda exigem configurar um projeto Supabase/Firebase e suas regras de acesso. Não há senha fictícia nem sincronização simulada.
+- As missões gamificadas são tarefas guiadas. Para praticar com enunciados reais, elas encaminham às provas oficiais CEV/UECE; o LUMEN não inventa questões e não as apresenta como oficiais.

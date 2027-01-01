@@ -1,31 +1,9 @@
 {
-  "id": "./",
-  "name": "LUMEN | Cursinho pessoal UECE 2027.2",
+  "name": "LUMEN · Cursinho UECE",
   "short_name": "LUMEN",
-  "description": "Seu cursinho pessoal de preparação para a UECE, com a Lumi.",
-  "lang": "pt-BR",
   "start_url": "./index.html",
-  "scope": "./",
   "display": "standalone",
-  "display_override": [
-    "standalone",
-    "minimal-ui"
-  ],
-  "orientation": "any",
-  "background_color": "#f7f3fc",
-  "theme_color": "#8060a8",
-  "icons": [
-    {
-      "src": "lumen-icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "lumen-icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
-  ]
+  "background_color": "#160d2c",
+  "theme_color": "#321950",
+  "description": "Plataforma pessoal de estudos para a UECE."
 }
